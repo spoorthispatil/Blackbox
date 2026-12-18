@@ -1,0 +1,15 @@
+# Core web application
+streamlit>=1.36
+requests>=2.31
+python-dotenv>=1.0
+
+# Mock black-box API (Module 8)
+flask>=3.0
+
+# Testing
+pytest>=8.0
+
+# Optional NLP extras (Module 10). The app runs without them and falls back
+# to a pure-Python cosine + BLEU implementation.
+# sentence-transformers>=2.7
+# nltk>=3.8

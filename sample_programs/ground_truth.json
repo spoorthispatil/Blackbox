@@ -1,0 +1,23 @@
+{
+  "billing": {
+    "source_file": "sample_programs/billing.c",
+    "function": "calc",
+    "parameters": ["a", "b"],
+    "reference_summary": "This function calculates the order total by multiplying the unit price by the quantity. If the total exceeds 1000, it applies a 10% discount.",
+    "reference_code": "int calc(int a, int b) {\n    int t = a * b;\n    if (t > 1000)\n        t = t - (t * 10 / 100);\n    return t;\n}"
+  },
+  "totals": {
+    "source_file": "sample_programs/totals.c",
+    "function": "total",
+    "parameters": ["n"],
+    "reference_summary": "This function adds up every integer from 0 up to but not including n by looping once per value, then returns the accumulated sum.",
+    "reference_code": "int total(int n) {\n    int i;\n    int sum = 0;\n    for (i = 0; i < n; i = i + 1) {\n        sum = sum + i;\n    }\n    return sum;\n}"
+  },
+  "maximum": {
+    "source_file": "sample_programs/maximum.c",
+    "function": "bigger",
+    "parameters": ["a", "b"],
+    "reference_summary": "This function compares two integers and returns the larger one, leaving the first argument unchanged when it is already the maximum.",
+    "reference_code": "int bigger(int a, int b) {\n    if (a < b) {\n        a = b;\n    }\n    return a;\n}"
+  }
+}

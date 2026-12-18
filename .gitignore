@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+storage/analyses/*
+!storage/analyses/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+storage/logs/
+storage/history.db
+storage/ghidra_projects/
+sample_programs/bin/*
+!sample_programs/bin/.gitkeep
+
+# local demo toolchain (JDK + Ghidra for headless decompilation)
+.tools/
+
+# Streamlit secrets
+.streamlit/secrets.toml
